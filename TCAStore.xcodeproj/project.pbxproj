@@ -10,14 +10,30 @@
 		0FBB41D430C08FC700FA523E /* ComposableArchitecture in Frameworks */ = {isa = PBXBuildFile; productRef = 0FBB41D330C08FC700FA523E /* ComposableArchitecture */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		0FBB420530C1D77E00FA523E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000100000000;
+			remoteInfo = TCAStore;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* TCAStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TCAStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0FBB420130C1D77E00FA523E /* TCAStoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TCAStoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		000000000000000000000010 /* TCAStore */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = TCAStore;
+			sourceTree = "<group>";
+		};
+		0FBB420230C1D77E00FA523E /* TCAStoreTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TCAStoreTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -29,6 +45,11 @@
 				0FBB41D430C08FC700FA523E /* ComposableArchitecture in Frameworks */,
 			);
 		};
+		0FBB41FE30C1D77E00FA523E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -36,6 +57,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000010 /* TCAStore */,
+				0FBB420230C1D77E00FA523E /* TCAStoreTests */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -44,6 +66,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000120 /* TCAStore.app */,
+				0FBB420130C1D77E00FA523E /* TCAStoreTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -72,6 +95,27 @@
 			productReference = 000000000000000000000120 /* TCAStore.app */;
 			productType = "com.apple.product-type.application";
 		};
+		0FBB420030C1D77E00FA523E /* TCAStoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0FBB420730C1D77E00FA523E /* Build configuration list for PBXNativeTarget "TCAStoreTests" */;
+			buildPhases = (
+				0FBB41FD30C1D77E00FA523E /* Sources */,
+				0FBB41FE30C1D77E00FA523E /* Frameworks */,
+				0FBB41FF30C1D77E00FA523E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0FBB420630C1D77E00FA523E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0FBB420230C1D77E00FA523E /* TCAStoreTests */,
+			);
+			name = TCAStoreTests;
+			productName = TCAStoreTests;
+			productReference = 0FBB420130C1D77E00FA523E /* TCAStoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -79,11 +123,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
+				LastSwiftUpdateCheck = 2700;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					000000000000000100000000 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					0FBB420030C1D77E00FA523E = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 000000000000000100000000;
 					};
 				};
 			};
@@ -105,12 +153,18 @@
 			projectRoot = "";
 			targets = (
 				000000000000000100000000 /* TCAStore */,
+				0FBB420030C1D77E00FA523E /* TCAStoreTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		000000000000000140000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		0FBB41FF30C1D77E00FA523E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
 			);
@@ -123,7 +177,20 @@
 			files = (
 			);
 		};
+		0FBB41FD30C1D77E00FA523E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0FBB420630C1D77E00FA523E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000100000000 /* TCAStore */;
+			targetProxy = 0FBB420530C1D77E00FA523E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		000000000000000011000000 /* Debug configuration for PBXProject "TCAStore" */ = {
@@ -338,6 +405,51 @@
 			};
 			name = Release;
 		};
+		0FBB420830C1D77E00FA523E /* Debug configuration for PBXNativeTarget "TCAStoreTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V4CW47KT4M;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.maclacerda.health.TCAStoreTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TCAStore.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TCAStore";
+			};
+			name = Debug;
+		};
+		0FBB420930C1D77E00FA523E /* Release configuration for PBXNativeTarget "TCAStoreTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V4CW47KT4M;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.maclacerda.health.TCAStoreTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TCAStore.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TCAStore";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -354,6 +466,14 @@
 			buildConfigurations = (
 				000000000000000111000000 /* Debug configuration for PBXNativeTarget "TCAStore" */,
 				000000000000000112000000 /* Release configuration for PBXNativeTarget "TCAStore" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		0FBB420730C1D77E00FA523E /* Build configuration list for PBXNativeTarget "TCAStoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0FBB420830C1D77E00FA523E /* Debug configuration for PBXNativeTarget "TCAStoreTests" */,
+				0FBB420930C1D77E00FA523E /* Release configuration for PBXNativeTarget "TCAStoreTests" */,
 			);
 			defaultConfigurationName = Release;
 		};

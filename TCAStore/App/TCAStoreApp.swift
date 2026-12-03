@@ -5,11 +5,11 @@ import ComposableArchitecture
 struct TCAStoreApp: App {
     var body: some Scene {
         WindowGroup {
-            CounterView(
+            ProductsView(
                 store: Store(
-                    initialState: CounterFeature.State()
+                    initialState: ProductsFeature.State()
                 ) {
-                    CounterFeature()
+                    ProductsFeature()
                 }
             )
         }
